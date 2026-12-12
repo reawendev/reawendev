@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-elvn.svg",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#ffffff",
+  "strongColor": "#006CFF",
+  "weakColor": "#6b7686",
+  "radarColor": "#006CFF",
+  "growingAnimation": true,
+  "contribColors": ["#0d1117", "#002a66", "#00439f", "#0057d4", "#006CFF"],
+  "l10n": {
+    "commit": "Commit",
+    "repo": "Repo",
+    "review": "Review",
+    "pullreq": "PR",
+    "issue": "Issue",
+    "contrib": "katkı"
+  }
+}

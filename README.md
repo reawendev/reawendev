@@ -40,8 +40,15 @@
 ### 📊 GitHub
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=reawendev&show_icons=true&hide_border=true&bg_color=000000&title_color=006CFF&icon_color=006CFF&text_color=c9d1d9&count_private=true" alt="GitHub istatistikleri">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reawendev&layout=compact&hide_border=true&bg_color=000000&title_color=006CFF&text_color=c9d1d9" alt="En çok kullanılan diller">
+
+<img src="https://komarev.com/ghpvc/?username=reawendev&label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenme&color=006CFF&style=for-the-badge" alt="Profil görüntülenme">
+
+<img src="./profile-3d-contrib/profile-elvn.svg" alt="3D katkı grafiği" width="100%">
+
+<img src="https://streak-stats.demolab.com?user=reawendev&locale=tr&background=000000&border=00000000&stroke=1f2933&ring=006CFF&fire=006CFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=006CFF&sideLabels=c9d1d9&dates=6b7686&hide_border=true" alt="Katkı serisi" width="100%">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=reawendev&bg_color=000000&color=c9d1d9&line=006CFF&point=FFFFFF&area=true&area_color=006CFF&hide_border=true&custom_title=Son%2030%20g%C3%BCn" alt="Aktivite grafiği" width="100%">
+
 </div>
 
 ### 🐍 Katkılar
